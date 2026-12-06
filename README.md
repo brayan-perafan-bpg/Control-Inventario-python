@@ -2,7 +2,7 @@
 Programa en Python que calcula la cantidad a pedir de cada artículo de un inventario según su stock mínimo.
 # Control de inventario - Fase 5 POA
 
-Solución en Python al Problema 3 (Inventarios) del curso Fundamentos
+Solución en Python al Problema 3 (Control de Inventarios) del curso Fundamentos
 de Programación, UNAD.
 
 ## Qué hace
