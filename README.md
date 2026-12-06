@@ -11,4 +11,4 @@ de Programación, UNAD.
 - Muestra un reporte con el nombre de cada artículo y la cantidad a solicitar.
 
 ## Cómo ejecutarlo
-python inventario.py
+python Control_Inventario.py
